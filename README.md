@@ -1,2 +1,2 @@
-# Inform-tica-Aplicada-a-Logistica-
+# Informatica-Aplicada-a-Logistica-
 Trabalhos de informática e Logistica
